@@ -1,0 +1,1 @@
+I think that creativity is when you expand through your limits to invent something new. It doesn't have to be a physical feature it can be a brand new idea. 
