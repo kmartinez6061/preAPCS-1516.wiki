@@ -1,0 +1,1 @@
+I predict that the expectations for problem solving involve firguring out the porblem and then resolving the situation. I believe this is what we are acquired to do in order to problem solve. Also the expectaions to writing programs is to have multiple trial and errors so that you know that the coding you're writing comes out to be correct.
